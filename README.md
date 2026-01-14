@@ -58,7 +58,7 @@ Repeats game until the user quits
 ---
 
 ## 🚀 Future Improvements
-Add more Instagram accounts
-Add difficulty levels
-Track high scores
-Convert to GUI using Tkinter
+👉 Add more Instagram accounts
+👉 Add difficulty levels
+👉 Track high scores
+👉 Convert to GUI using Tkinter
