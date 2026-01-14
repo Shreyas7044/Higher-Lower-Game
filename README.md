@@ -53,7 +53,7 @@ Repeats game until the user quits
 ---
 
 ## 🖼️ Screenshot
-![Application Screenshot]()
+![Application Screenshot](Higher-Lower-Game/screenshot.png)
 
 ---
 
